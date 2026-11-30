@@ -1,17 +1,12 @@
-# OpenApoc RU v0.3.4
+# What's new in OpenApoc RU 0.3.4
 
-The installer is currently unavailable for public download.
+This update tidies up a few places where the Russian text didn’t fit.
 
-This version of the Russian localization for OpenApoc `20260408` on Windows. It includes the cityscape and battlescape interfaces, UFOpaedia, research, manufacturing, equipment and vehicle names, and dynamic Gettext messages.
+- UFOpaedia organisation pages have room for the full diplomacy line without crowding the balance or income labels. The shortcut list is wider, too.
+- Advanced settings now have Russian headings for the city and battle sections, more space between rows, and a shorter equipment templates label that fits.
 
-In `v0.3.4`, all five diplomacy states fit on one line for the organisation pages checked. The UFOpaedia shortcut list is wider. Advanced settings have Russian section headings, taller rows, and a shorter equipment template label.
+I tested this version in a new campaign on OpenApoc `20260408` for Windows. Some settings labels, default base names, and units are still in English. [Known limitations](ENGINE_LIMITATIONS_EN.md)
 
-## Install
+The installer hasn’t been published because permission to share the translated game descriptions is still unconfirmed. If you already have FULL, see the [installation and update guide](INSTALL.md#english).
 
-1. Extract `OpenApoc_RU_0.3.4_FULL.zip` into the OpenApoc root and merge the `data` folder.
-2. Enable `openapoc_ru` after `base` in the Launcher.
-3. Select Russian (`ru_RU.UTF-8`) and launch the game.
-
-A lawful copy of X-COM: Apocalypse is required. Some labels and units remain in English due to engine limitations. Test existing saves with a copy. [Update and uninstall](INSTALL.md#english) · [Engine limitations](ENGINE_LIMITATIONS_EN.md) · [Credits and license](CREDITS.md)
-
-[SHA-256 of the verified local FULL](BUILD.md#sha-256)
+Thanks to everyone who worked on the original Russian translation and to the OpenApoc team. [Credits and licenses](CREDITS.md)
