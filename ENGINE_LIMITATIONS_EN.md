@@ -1,0 +1,12 @@
+# OpenApoc 20260408 engine limitations
+
+These findings refer to the `20260408` tag, commit `ebeefb07f907f7c93bcfdd761c6875d1c6e0465b`. [Russian version](ENGINE_LIMITATIONS.md)
+
+| Area | Source and function | Engine behavior |
+| --- | --- | --- |
+| Default base names | [`GameState::startGame()`](https://github.com/OpenApoc/OpenApoc/blob/20260408/game/state/gamestate.cpp#L675) and [`BaseBuyScreen::eventOccurred()`](https://github.com/OpenApoc/OpenApoc/blob/20260408/game/ui/city/basebuyscreen.cpp#L146) | Both paths construct `Base N` from an English literal. Campaign saves store the same display field that players can edit. |
+| Notification and advanced option labels | [`framework/options.cpp`](https://github.com/OpenApoc/OpenApoc/blob/20260408/framework/options.cpp#L277), [`ConfigFile::describe()`](https://github.com/OpenApoc/OpenApoc/blob/20260408/framework/configfile.cpp#L412), [`InGameOptions::loadList()`](https://github.com/OpenApoc/OpenApoc/blob/20260408/game/ui/general/ingameoptions.cpp#L93), and [`MoreOptions::addChildLabelToControl()`](https://github.com/OpenApoc/OpenApoc/blob/20260408/game/ui/general/moreoptions.cpp#L527) | Option descriptions are constructed before the engine installs the active locale. Dynamic rows read those stored descriptions. The two section headings use localized static labels in the mod's XML form. |
+| Some UFOpaedia weapon and ammunition stats | [`UfopaediaCategoryView::setFormStats()`](https://github.com/OpenApoc/OpenApoc/blob/20260408/game/ui/ufopaedia/ufopaediacategoryview.cpp#L459) | The ammunition and weapon-without-a-clip branch sets `Range` and `Fire Rate` directly. Other branches use `tr()` for these labels. |
+| Units | [`UfopaediaCategoryView::setFormStats()`](https://github.com/OpenApoc/OpenApoc/blob/20260408/game/ui/ufopaedia/ufopaediacategoryview.cpp#L385) | `m` and `r/s` are part of fixed C++ format strings. |
+| Dates | [`GameTime::getLongDateString()` and `getShortDateString()`](https://github.com/OpenApoc/OpenApoc/blob/20260408/game/state/gametime.cpp#L65) | Gettext localizes the translated date components. The engine sets the order and punctuation, including the comma before the year. |
+| Save day label and briefing placeholder | [`SaveMenu`](https://github.com/OpenApoc/OpenApoc/blob/20260408/game/ui/general/savemenu.cpp#L130) and [`BattleBriefing`](https://github.com/OpenApoc/OpenApoc/blob/20260408/game/ui/battle/battlebriefing.cpp#L57) | The engine writes the `Day ` prefix and briefing placeholder directly into UI controls. |

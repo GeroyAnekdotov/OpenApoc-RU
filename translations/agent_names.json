@@ -1,0 +1,29 @@
+{
+  "Male": {
+    "Alex": "Алекс",
+    "Steve": "Стив",
+    "John": "Джон",
+    "Max": "Макс",
+    "Zack": "Зак",
+    "Michael": "Майкл",
+    "Peter": "Питер"
+  },
+  "Female": {
+    "Steph": "Стеф",
+    "Alice": "Элис",
+    "Jane": "Джейн",
+    "Maria": "Мария",
+    "Naomi": "Наоми",
+    "Clara": "Клара",
+    "Jennifer": "Дженнифер"
+  },
+  "second_names": {
+    "Smith": "Смит",
+    "Jones": "Джонс",
+    "Taylor": "Тейлор",
+    "Brown": "Браун",
+    "Williams": "Уильямс",
+    "Green": "Грин",
+    "Clarke": "Кларк"
+  }
+}
