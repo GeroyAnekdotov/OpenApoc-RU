@@ -8,7 +8,7 @@ It's a free, unofficial fan translation. The game plays as before.
 
 ## Download
 
-**The 0.3.4 installer hasn't been published.** It includes Russian translations of original UFOpaedia and research descriptions, and permission to distribute those texts hasn't been confirmed. I'll add the download link here when the archive is available.
+**[Download OpenApoc RU 0.3.4](https://github.com/GeroyAnekdotov/OpenApoc-RU/releases/download/v0.3.4/OpenApoc_RU_0.3.4_FULL.zip)** · [Release page](https://github.com/GeroyAnekdotov/OpenApoc-RU/releases/tag/v0.3.4)
 
 ## What you'll need
 
@@ -23,7 +23,7 @@ I’ve tested the translation with [OpenApoc 20260408 for Windows](https://githu
 
 ## Installation
 
-If you already have `OpenApoc_RU_0.3.4_FULL.zip`:
+Once you have the archive:
 
 1. Extract it next to `OpenApoc.exe` and merge the `data` folders.
 2. In the OpenApoc Launcher, enable `openapoc_ru` after `base`.

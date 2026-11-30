@@ -7,6 +7,6 @@ This update tidies up a few places where the Russian text didn’t fit.
 
 I tested this version in a new campaign on OpenApoc `20260408` for Windows. Some settings labels, default base names, and units are still in English. [Known limitations](ENGINE_LIMITATIONS_EN.md)
 
-The installer hasn’t been published because permission to share the translated game descriptions is still unconfirmed. If you already have FULL, see the [installation and update guide](INSTALL.md#english).
+[Download FULL](https://github.com/GeroyAnekdotov/OpenApoc-RU/releases/download/v0.3.4/OpenApoc_RU_0.3.4_FULL.zip) · [Installation and updates](INSTALL.md#english)
 
 Thanks to everyone who worked on the original Russian translation and to the OpenApoc team. [Credits and licenses](CREDITS.md)

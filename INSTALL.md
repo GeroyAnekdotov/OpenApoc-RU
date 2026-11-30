@@ -4,7 +4,7 @@
 
 ## Русский
 
-Эта инструкция для тех, у кого уже есть `OpenApoc_RU_0.3.4_FULL.zip`. Архив пока не опубликован. Нужны OpenApoc `20260408` для Windows и установленная X-COM: Apocalypse.
+Нужны OpenApoc `20260408` для Windows и установленная X-COM: Apocalypse. [Скачать OpenApoc_RU_0.3.4_FULL.zip](https://github.com/GeroyAnekdotov/OpenApoc-RU/releases/download/v0.3.4/OpenApoc_RU_0.3.4_FULL.zip)
 
 ### Установка
 
@@ -28,7 +28,7 @@
 
 ## English
 
-These steps are for anyone who already has `OpenApoc_RU_0.3.4_FULL.zip`. The archive hasn’t been published yet. You’ll need OpenApoc `20260408` for Windows and an installed copy of X-COM: Apocalypse.
+You’ll need OpenApoc `20260408` for Windows and an installed copy of X-COM: Apocalypse. [Download OpenApoc_RU_0.3.4_FULL.zip](https://github.com/GeroyAnekdotov/OpenApoc-RU/releases/download/v0.3.4/OpenApoc_RU_0.3.4_FULL.zip)
 
 ### Install
 

@@ -19,4 +19,4 @@ python tools/build.py --baseline PATH_TO_OPENAPOC_DATA_ROOT --upstream PATH_TO_P
 4d6dcb9bd78713c97508b8d63aca34282cc86bc30118dadafae2dd4a502f70d1
 ```
 
-Контрольная сумма относится к проверенному локальному архиву. / This checksum identifies the verified local archive.
+[Файл контрольной суммы / Checksum file](https://github.com/GeroyAnekdotov/OpenApoc-RU/releases/download/v0.3.4/OpenApoc_RU_0.3.4_FULL.zip.sha256)
