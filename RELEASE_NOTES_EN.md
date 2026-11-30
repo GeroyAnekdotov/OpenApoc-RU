@@ -5,7 +5,7 @@ This update tidies up a few places where the Russian text didn’t fit.
 - UFOpaedia organisation pages have room for the full diplomacy line without crowding the balance or income labels. The shortcut list is wider, too.
 - Advanced settings now have Russian headings for the city and battle sections, more space between rows, and a shorter equipment templates label that fits.
 
-I tested this version in a new campaign on OpenApoc `20260408` for Windows. Some settings labels, default base names, and units are still in English. [Known limitations](ENGINE_LIMITATIONS_EN.md)
+This version is for OpenApoc `20260408` on Windows. Some settings labels, default base names, and units are still in English. [Known limitations](ENGINE_LIMITATIONS_EN.md)
 
 [Download FULL](https://github.com/GeroyAnekdotov/OpenApoc-RU/releases/download/v0.3.4/OpenApoc_RU_0.3.4_FULL.zip) · [Installation and updates](INSTALL.md#english)
 

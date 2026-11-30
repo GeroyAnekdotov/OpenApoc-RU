@@ -12,7 +12,7 @@ It's a free, unofficial fan translation. The game plays as before.
 
 ## What you'll need
 
-I’ve tested the translation with [OpenApoc 20260408 for Windows](https://github.com/OpenApoc/OpenApoc/releases/tag/20260408). You’ll also need an installed copy of [X-COM: Apocalypse](https://store.steampowered.com/app/7660/XCOM_Apocalypse/).
+The translation is for [OpenApoc 20260408 for Windows](https://github.com/OpenApoc/OpenApoc/releases/tag/20260408). You’ll also need an installed copy of [X-COM: Apocalypse](https://store.steampowered.com/app/7660/XCOM_Apocalypse/).
 
 ## What's in Russian
 
@@ -31,15 +31,11 @@ Once you have the archive:
 
 [Updating or removing the translation](INSTALL.md#english)
 
-## Screenshots
-
-The main menu, UFOpaedia, and equipment screenshots are still in the local release materials while I check whether I can share the original game content shown in them.
-
 ## Known limitations
 
 You'll still see English in a few places, including default base names such as `Base 1`, some settings labels, and a few UFOpaedia stats and units. Month and day names are translated, while the game still controls the date layout.
 
-The translation has been tested in a new campaign. Make a copy of any older save before loading it. It may still contain names and descriptions in its previous language. Mods that change the same screens or text can behave differently depending on load order. [More about the engine limitations](ENGINE_LIMITATIONS_EN.md)
+Older saves can still contain names and descriptions in their previous language. Make a copy before loading one. Mods that change the same screens or text can behave differently depending on load order. [More about the engine limitations](ENGINE_LIMITATIONS_EN.md)
 
 ## Thanks
 
