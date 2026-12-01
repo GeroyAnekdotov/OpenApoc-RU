@@ -1,0 +1,8 @@
+OpenApoc-RU 0.3.5 для OpenApoc 20260916
+
+Скопируйте openapoc.mo из этой папки в data/languages/ru_RU/LC_MESSAGES внутри OpenApoc.
+В Launcher включите openapoc_ru после base и нажмите Exit для сохранения.
+Снова откройте Launcher, выберите русский язык на вкладке Settings и нажмите Play.
+В архиве FULL каталог Gettext уже лежит по нужному пути.
+
+Для OpenApoc 20260408 используйте OpenApoc-RU 0.3.4 в отдельной папке игры.
